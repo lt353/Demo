@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Class Demos - Mālama Digital Care</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif;
+            background: linear-gradient(135deg, #e8f5f3 0%, #f0f9f7 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo {
+            width: 300px;
+            margin: 0 auto 30px;
+        }
+
+        .logo img {
+            width: 100%;
+            height: auto;
+        }
+
+        h1 {
+            font-size: 48px;
+            color: #2d3748;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 22px;
+            color: #4a5568;
+        }
+
+        .demos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .demo-card {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            display: block;
+        }
+
+        .demo-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
+        }
+
+        .demo-icon {
+            font-size: 56px;
+            margin-bottom: 20px;
+        }
+
+        .demo-title {
+            font-size: 28px;
+            color: #4db8a8;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .demo-description {
+            font-size: 16px;
+            color: #4a5568;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+
+        .demo-meta {
+            display: flex;
+            gap: 10px;
+            flex-wrap: wrap;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .badge-duration {
+            background: #f0f9f7;
+            color: #4db8a8;
+        }
+
+        .badge-track {
+            background: #fff5e6;
+            color: #e89a3c;
+        }
+
+        .badge-slides {
+            background: #f3f4f6;
+            color: #6b7280;
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 32px;
+            }
+
+            .subtitle {
+                font-size: 18px;
+            }
+
+            .demos-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .demo-card {
+                padding: 30px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Interactive Class Demos</h1>
+            <p class="subtitle">Experience our hands-on workshops for Hawaiian kūpuna</p>
+        </div>
+
+        <div class="demos-grid">
+            <a href="password-manager/" class="demo-card">
+                <div class="demo-icon">🔐</div>
+                <h2 class="demo-title">Password Manager</h2>
+                <p class="demo-description">
+                    Learn how to use LastPass to remember just ONE password while keeping all your accounts secure. Set up 2-Factor Authentication for bank and email.
+                </p>
+                <div class="demo-meta">
+                    <span class="badge badge-duration">90 minutes</span>
+                    <span class="badge badge-slides">12 slides</span>
+                    <span class="badge badge-track">Cyber Safety Track</span>
+                </div>
+            </a>
+
+            <a href="scam-recognition/" class="demo-card">
+                <div class="demo-icon">🚨</div>
+                <h2 class="demo-title">Email & Text Scams</h2>
+                <p class="demo-description">
+                    Spot the red flags in suspicious emails and texts. Practice with real examples in a safe environment. Learn our Stop, Pause, Check system.
+                </p>
+                <div class="demo-meta">
+                    <span class="badge badge-duration">45 minutes</span>
+                    <span class="badge badge-slides">8 slides</span>
+                    <span class="badge badge-track">Cyber Safety Track</span>
+                </div>
+            </a>
+
+            <a href="email-detox/" class="demo-card">
+                <div class="demo-icon">📧</div>
+                <h2 class="demo-title">Email Detox</h2>
+                <p class="demo-description">
+                    Safely unsubscribe from unwanted emails and organize what matters. Create labels for family emails and reduce inbox clutter.
+                </p>
+                <div class="demo-meta">
+                    <span class="badge badge-duration">45 minutes</span>
+                    <span class="badge badge-slides">11 slides</span>
+                    <span class="badge badge-track">Digital Life Makeover</span>
+                </div>
+            </a>
+        </div>
+    </div>
+</body>
+</html>
